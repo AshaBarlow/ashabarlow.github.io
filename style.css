@@ -6,7 +6,7 @@ body {
     justify-content: center;
     min-height: 100vh;
     margin: 0;
-    background-image: url(background-img.jpg);
+    background-image: url(photo.jpg);
     z-index: -1;
   }
 
