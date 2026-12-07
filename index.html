@@ -1,0 +1,34 @@
+<!--Asha Barlow and Sashenka Plascencia Macias-->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>The Bomb.com</title>
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+
+    <body>
+        <div class="container">
+            <h1>The Bomb.com</h1>
+            <div class="bomb" id="bomb" onclick="randomizePrompt()">Who...</div>
+            <div class="prompt-window" id="prompt"></div>
+            <div id="timer-display" class="timer-display"></div>
+        <div class="button-group">
+            <button id="start-button" onclick="startTimer()">Begin</button>
+            <button id="reset-button" onclick="resetGame()">Reset</button>
+        </div>
+        <div class="colored-box">
+        <p>
+            Directions: Start the game by clicking start  and than tap on the bomb
+             to summon the first prompt. Pass the device to your friend who best suites
+             the criteria and they than press the bomb as well getting a new prompt
+             and passing it to the friend who suites it best. There is a timer counting 
+             down for when the bomb will go off marking the end of the round, the last 
+            person to be passed the device subsequently loses the round! so raise your volume and begin to play! 
+        </p>
+        </div>
+        <script src="Script.js"></script>
+    </body>
+</html>
